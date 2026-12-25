@@ -1,5 +1,7 @@
 # Neurosymbolic Learning and Reasoning
 
+Learned components can supply facts to a reasoner, score candidate programs or receive training signals from logical constraints. The studies below examine how those interfaces affect what a system can infer and how its conclusions can be checked.
+
 ## Integration targets and historical foundations
 
 - **KBANN** - Towell and Shavlik translate propositional domain theories into a neural network, then refine it by backpropagation. Rules initialize the architecture; subsequent training need not preserve them as hard constraints. [Towell and Shavlik 1994](<https://ftp.cs.wisc.edu/machine-learning/shavlik-group/towell.aij94.pdf> "Knowledge-based artificial neural networks; Artificial Intelligence").
